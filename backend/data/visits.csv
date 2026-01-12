@@ -1,0 +1,8 @@
+visit_id,patient_id,visit_date,clinician,notes,diagnosis
+1,1,2025-01-05,Dr. A,"High fever, severe headache","Influenza (Flu)"
+2,2,2025-01-05,Dr. B,"Vomiting and abdominal discomfort after eating outside","Food Poisoning"
+3,3,2025-01-08,Dr. C,"Shortness of breath during cold weather","Asthma Exacerbation"
+4,4,2025-01-10,Dr. A,"Runny nose, mild cough, sore throat","Common Cold"
+5,5,2025-01-11,Dr. B,"Severe diarrhea, nausea, abdominal cramps","Gastroenteritis"
+6,2,2025-01-12,Dr. A,"Recurring sore throat, mild fever","Tonsillitis"
+7,1,2025-01-14,Dr. C,"Fatigue, persistent cough, loss of smell","COVID-19"

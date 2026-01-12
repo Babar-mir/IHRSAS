@@ -1,0 +1,9 @@
+SQlAclhemy
+uvicorn
+fastapi
+pydantic
+sqlmodel
+passlib
+bcrypt
+python-jose
+pandas

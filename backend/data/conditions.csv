@@ -1,0 +1,12 @@
+condition_id,condition_name,typical_symptoms
+1,Common Cold,"runny nose,sore throat,cough,fatigue"
+2,Influenza (Flu),"fever,cough,body ache,chills,fatigue,headache"
+3,Migraine,"headache,light sensitivity,nausea"
+4,Gastroenteritis,"nausea,vomiting,diarrhea,abdominal pain,fever"
+5,Food Poisoning,"vomiting,diarrhea,abdominal pain,fever"
+6,Asthma Attack,"shortness of breath,chest pain,cough,fatigue"
+7,Tonsillitis,"throat pain,fever,sore throat,headache"
+8,COVID-19,"fever,cough,fatigue,loss of appetite,body ache"
+9,Allergic Rhinitis,"runny nose,sneezing,throat pain"
+10,Typhoid,"fever,abdominal pain,headache,constipation"
+
